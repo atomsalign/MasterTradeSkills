@@ -1,6 +1,6 @@
 # LibCraftingProfessions
 
-LibCraftingProfessions is a small library designed to provide a universal interface for crafting professions in Vanilla WoW (version 1.12.1) and Turtle WoW. The library encapsulates interactions with the game's user interface, allowing addon developers to easily retrieve information about character professions and skills.
+LibCraftingProfessions is a small library designed to provide a universal interface for crafting professions in Vanilla WoW (version 1.12.1). The library encapsulates interactions with the game's user interface, allowing addon developers to easily retrieve information about character professions and skills.
 
 ## Key Features
 
