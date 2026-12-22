@@ -3,7 +3,7 @@
 - Fixes the error `AceConfigDialog-3.0.lua:1968: attempt to index field 'frame'` that appears with newer aux versions. The bundled options library now ignores panels it can not handle.
 - Builds the list of alts once per tooltip instead of once per recipe. This cuts hover lag on common reagents.
 
-A World of Warcraft 1.12 addon that enhances the tooltip of trade skill ingredients.
+A World of Warcraft 1.12.1 addon that enhances the tooltip of trade skill ingredients.
 
 ### Features
 - Show recipes where the selected ingredient is used in
@@ -15,7 +15,7 @@ A World of Warcraft 1.12 addon that enhances the tooltip of trade skill ingredie
 - Show if the recipe is ingredient of another recipe (refer to +/- in front of the recipe)
 - Adjustable options (use `/mts options` command)
 - Support all your characters on the same realm
-- Support custom recipes added by some 1.12 servers
+- Support custom recipes added by some 1.12.1 servers
 
 ### Usage
 - Install the addon
