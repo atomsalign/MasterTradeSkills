@@ -1,3 +1,8 @@
+## Changes in this fork
+
+- Fixes the error `AceConfigDialog-3.0.lua:1968: attempt to index field 'frame'` that appears with newer aux versions. The bundled options library now ignores panels it can not handle.
+- Builds the list of alts once per tooltip instead of once per recipe. This cuts hover lag on common reagents.
+
 A World of Warcraft: Vanilla and [Turtle WoW](https://turtle-wow.org) addon that enhances the tooltip of trade skill ingredients.
 
 ### Features

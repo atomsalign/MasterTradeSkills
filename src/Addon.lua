@@ -136,6 +136,8 @@ function MasterTradeSkills:CreateTooltipItemGroups(reagent_id)
     end
 
     local player_db = self.db:GetOrCreatePlayer()
+    -- PERF PATCH: build the alt list once per tooltip instead of once per craft.
+    local other_characters = self.db_options.ShowAltName and self.db:GetOtherCharactersFromCurrentRealm() or {}
     ---@type TooltipItemGroup[]
     local item_groups = {}
     for localized_profession_name, crafts in pairs(localized_profession_to_crafts) do
@@ -160,7 +162,7 @@ function MasterTradeSkills:CreateTooltipItemGroups(reagent_id)
 
             ---@type table<string, string>
             local other_character_to_difficulty = {}
-            for _, character in ipairs(self.db:GetOtherCharactersFromCurrentRealm()) do
+            for _, character in ipairs(other_characters) do
                 other_character_to_difficulty[character.name] = character.profession_to_skill_to_difficulty[localized_profession_name][craft.localized_spell_name]
             end
 

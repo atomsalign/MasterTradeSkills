@@ -1965,6 +1965,11 @@ end
 do
 	local tree = {}
 	function InterfaceOptions_AddCategory(widget, addon, position)
+		-- FIX: this vanilla shim only understands AceGUI widgets. Other addons
+		-- (e.g. aux) pass a plain panel frame with no .frame -> ignore those.
+		if type(widget) ~= "table" or type(widget.frame) ~= "table" or not widget.GetUserData then
+			return
+		end
 		local parent = widget.frame.parent;
 		local appName = widget:GetUserData("appName")
 		if (parent) then
