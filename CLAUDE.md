@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## About MasterTradeSkills
 
-MasterTradeSkills is a World of Warcraft addon for Vanilla WoW and Turtle WoW that enhances item tooltips to show crafting recipe information. It displays which recipes use a particular ingredient, recipe sources, skill requirements, and information about alternate characters who know the recipes.
+MasterTradeSkills is a World of Warcraft addon for Vanilla WoW 1.12.1 that enhances item tooltips to show crafting recipe information. It displays which recipes use a particular ingredient, recipe sources, skill requirements, and information about alternate characters who know the recipes.
 
 ## Development Environment
 

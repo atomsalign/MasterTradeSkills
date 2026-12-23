@@ -1,24 +1,24 @@
 ### Revision 14 (2025/12/21)
-- Turtle: Update localization
+- Update localization
 
 ### Revision 14 (2025/09/09)
-- Turtle: Add a lot of missing recipes
+- Add a lot of missing recipes
 - Fix a bunch of data errors
 - Add craft spell id to craft objects
 - Fix debug mode
 
 ### Revision 13 (2025/09/05)
-- Turtle: Add new 1.18 alchemy concoction recipes
-- Turtle: Add localization updates from patch 1.18.7230
+- Add new 1.18 alchemy concoction recipes
+- Add localization updates from patch 1.18.7230
 
 ### Revision 13 (2025/08/17)
-- Turtle: Support the latest localization updates (including deDE game client)
+- Support the latest localization updates (including deDE game client)
 
 ### Revision 12 (2025/08/16)
-- Turtle: Fix Jewelcrafting database errors
-- Turtle: Add some missing 1.17.2 recipes
-- Turtle: Add some 1.18.0 recipe changes
-- Turtle: Support Disguise profession
+- Fix Jewelcrafting database errors
+- Add some missing 1.17.2 recipes
+- Add some 1.18.0 recipe changes
+- Support Disguise profession
 
 ### Revision 11 (2025/06/11)
 - Fix a lot of database errors
@@ -28,9 +28,9 @@
 
 ### Revision 9 (2025/06/10)
 - Vanilla: Fix a bunch of localization mistakes
-- Turtle: Fully support esES, ptBR and zhCN locales
-- Turtle: Add several missing crafts
-- Turtle: Fix and rework Jewelcrafting
+- Fully support esES, ptBR and zhCN locales
+- Add several missing crafts
+- Fix and rework Jewelcrafting
 
 ### Revision 8 (2025/06/07)
 - Attempt to work around a supposed bug in SpellInfo SuperWoW function
@@ -39,11 +39,11 @@
 - Significantly improve localization support by using SuperWoW (if available)
 
 ### Revision 6 (2025/06/01)
-- Add a couple of missing Turtle-specific recipes
+- Add a couple of missing server-specific recipes
 - Add GetCraftsByRecipeId to public API
 
 ### Revision 5 (2025/05/03)
-- Support Turtle WoW Jewelcrafting profession (by [KasVital](https://github.com/KasVital))
+- Support Jewelcrafting profession (by [KasVital](https://github.com/KasVital))
 
 ### Revision 4 (2024/11/09)
 - Add locale modules for profession names
@@ -52,7 +52,7 @@
 - Fix library in-memory upgrade process
 
 ### Revision 3 (2024/11/03)
-- Add new Turtle WoW recipes for Vanilla professions
+- Add new recipes for Vanilla professions
 - Fix craft indentation
 - Update some translations
 

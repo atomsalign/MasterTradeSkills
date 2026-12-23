@@ -1,11 +1,11 @@
 ### Revision 18 (2025/09/05)
-- Turtle: Support localization changes from patch 1.18.7230
+- Support localization changes from patch 1.18.7230
 
 ### Revision 17 (2025/08/17)
-- Turtle: Support latest localization updates
+- Support latest localization updates
 
 ### Revision 16 (2025/08/16)
-- Turtle: Support 1.18.0 patch
+- Support 1.18.0 patch
 
 ### Revision 15 (2025/06/13)
 - Fix broken TradeSkillFrame filters
@@ -29,7 +29,7 @@
 - Support all modern major 1.12 profession frame replacement addons with all their quirks and little details ([AdvancedTradeSkillWindow](https://github.com/laytya/AdvancedTradeSkillWindow-vanilla), [AdvancedTradeSkillWindow2](https://github.com/Shellyoung/AdvancedTradeSkillWindow2), [Artisan](https://github.com/Otari98/Artisan))
 
 ### Revision 5 (2025/05/03)
-- Support Turtle WoW Jewelcrafting profession
+- Support Jewelcrafting profession
 - Add esMX and ptBR locales
 
 ### Revision 2 (2024/11/02)

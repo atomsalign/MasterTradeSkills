@@ -1,14 +1,14 @@
 ### v2.5.9 (2025/12/21)
-- Update LibCrafts (support latest Turtle localization changes)
+- Update LibCrafts (support latest server localization changes)
 
 ### v2.5.8 (2025/09/09)
-- Update LibCrafts (add a lot of Turtle recipes, fix data errors)
+- Update LibCrafts (add a lot of custom recipes, fix data errors)
 
 ### v2.5.7 (2025/09/05)
-- Update LibCrafts and LibCraftingProfessions (support latest Turtle localization changes, add new alchemy recipes)
+- Update LibCrafts and LibCraftingProfessions (support latest server localization changes, add new alchemy recipes)
  
 ### v2.5.6 (2025/08/17)
-- Update LibCrafts and LibCraftingProfessions (support latest Turtle localization changes)
+- Update LibCrafts and LibCraftingProfessions (support latest server localization changes)
 
 ### v2.5.5 (2025/08/16)
 - Update LibCrafts and LibCraftingProfessions
@@ -42,7 +42,7 @@
 - Update LibCraftingProfessions
 
 ### v2.4 (2025/05/03)
-- Support Turtle WoW Jewelcrafting profession (thanks to [KasVital](https://github.com/KasVital))
+- Support Jewelcrafting profession (thanks to [KasVital](https://github.com/KasVital))
 - Support esMX and ptBR database locales
 
 ### v2.3 (2024/11/09)
@@ -50,7 +50,7 @@
 - Fix some minor code issues
 
 ### v2.2 (2024/11/03)
-- Support new Turtle WoW recipes for Vanilla professions
+- Support new recipes for Vanilla professions
 
 ### v2.1 (2024/11/02)
 - Get rid of ReagentData dependency and migrate to LibCrafts to make the database maintenance significantly easier
